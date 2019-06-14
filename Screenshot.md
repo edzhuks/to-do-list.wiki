@@ -1,0 +1,1 @@
+![](https://github.com/edzhuks/to-do-list/blob/master/ToDoListScreenshot.png)
